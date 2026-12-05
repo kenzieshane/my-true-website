@@ -82,15 +82,5 @@ var blog = document.getElementById('blog-link');
 var blog2 = document.getElementById('blog2-link');
 
 if (isIE()) {
-    if (blog) {
-        blog.href = '#';
-        blog.textContent = 'Blogs (Not supported in IE)';
-        blog.style.color = '#999';
-    }
-    if (blog2) {
-        blog2.style.fontSize = '12px';
-        blog2.href = '#';
-        blog2.textContent = 'Blogs (Not supported in IE)';
-        blog2.style.color = '#999';
-    }
+    
 }
